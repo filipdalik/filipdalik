@@ -109,6 +109,7 @@ My personal website, created to present my work and development projects.
 <a href="https://github.com/filipdalik?tab=repositories">
   <img src="https://img.shields.io/badge/ALL_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" alt="All repositories">
 </a>
+&nbsp;&nbsp;&nbsp;
 <a href="https://www.instagram.com/filipp.48/">
   <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
 </a>
