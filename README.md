@@ -25,11 +25,11 @@ A responsive personal website featuring an introduction, projects, skills and co
 
 `CSS` · `Responsive design` · `Accessibility`
 
-## Technologies
+## Technologies & tools
 
-- **Java** — application and game development
-- **Maven** — Java project builds
-- **CSS** — responsive layouts and adaptive styling
+- **Programming:** Java
+- **Web:** HTML, CSS
+- **Build & version control:** Maven, Git
 
 ## Explore my work
 
