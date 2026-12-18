@@ -1,63 +1,59 @@
-![Filip Dalík — Software and Web Development](./assets/profile-header.svg)
+# 💫 About Me:
 
-<p align="center">
-  <a href="https://filipdalik.github.io/osobni-stranka/"><strong>Portfolio</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/filipdalik?tab=repositories"><strong>Repositories</strong></a>
-</p>
+🛠️ I'm currently working on:<br>
+Developing my programming skills and building personal projects, including Java applications and web projects.<br><br>
 
-## About
+💻 I'm interested in:<br>
+Software development, application development, web technologies, and practical uses of AI.<br><br>
 
-I enjoy building software across programming languages, from application logic and games to responsive web interfaces. I like learning new technologies, solving problems and exploring how AI can support software development.
+📚 I'm currently improving:<br>
+My knowledge of C#, Java, Python, web development, databases, and object-oriented programming.<br><br>
 
-## Selected projects
+💬 Ask me about:<br>
+Java, C#, Python, HTML, CSS, JavaScript, Git, or my personal projects.<br><br>
 
-### [Personal portfolio](https://github.com/filipdalik/osobni-stranka)
+⚡ Fun fact:<br>
+I enjoy turning ideas into working applications and learning by building things.
 
-A responsive personal website for presenting projects, skills and contact information. Its styling adapts to dark mode, increased contrast and reduced motion preferences.
+# 💻 Tech Stack:
 
-**HTML · CSS · Responsive design**
+### Programming Languages & Web
+![C#](https://img.shields.io/badge/C%23-%23512BD4.svg?style=for-the-badge&logo=csharp&logoColor=white)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
 
-[Live website](https://filipdalik.github.io/osobni-stranka/)
+### Database & Tools
+![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Visual Studio Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-### [Tajemné městečko](https://github.com/filipdalik/TajemneMesteckoHra)
+### Other Skills
+![AI](https://img.shields.io/badge/AI_Tools-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 
-A Java text adventure in which players explore a town, interact with characters, collect items and complete quests.
+# 🚀 Featured Projects:
 
-**Java · Maven · Game development**
+- **[Florbalová aplikace](https://github.com/filipdalik/Florbalova_aplikace)** – Java Swing application for managing floorball matches, match time, scores, goals, assists, penalties, and statistics.
+- **[Tajemné městečko](https://github.com/filipdalik/TajemneMesteckoHra)** – Java text adventure game with exploration, characters, items, and quests.
+- **[Personal portfolio](https://github.com/filipdalik/osobni-stranka)** – Personal website presenting my work and projects. [Live website](https://filipdalik.github.io/osobni-stranka/).
 
-### [Florbalová aplikace](https://github.com/filipdalik/Florbalova_aplikace)
+# 📊 GitHub Stats:
 
-A Java Swing application for managing floorball matches, including the match timer, scores, goals, assists, penalties and statistics.
+![](https://github-readme-stats.vercel.app/api?username=filipdalik&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=filipdalik&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=filipdalik&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-**Java · Swing · Application development**
+## 🏆 GitHub Trophies
 
-## Technologies & tools
-
-### Programming languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,java,python,html,css,js" alt="C#, Java, Python, HTML, CSS and JavaScript" />
-</p>
-
-### Tools & technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" alt="MySQL, Git, GitHub and Visual Studio Code" />
-</p>
-
-| Skill | Level |
-| --- | --- |
-| C# | Intermediate |
-| Java | Intermediate |
-| Python | Intermediate |
-| HTML & CSS | Intermediate |
-| JavaScript | Intermediate |
-| MySQL | Intermediate |
-| Git & GitHub | Intermediate |
-| Visual Studio Code | Intermediate |
-| AI tools and AI-assisted workflows | Advanced |
+![](https://github-profile-trophy.vercel.app/?username=filipdalik&theme=gruvbox&no-frame=false&no-bg=true&margin-w=4)
 
 ---
 
-All projects featured here are independently developed. Feel free to explore the repositories to see the code and implementation details.
+<p align="center">
+  <a href="https://filipdalik.github.io/osobni-stranka/">Portfolio</a> ·
+  <a href="https://github.com/filipdalik?tab=repositories">All repositories</a>
+</p>
