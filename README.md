@@ -9,13 +9,20 @@ Building practical projects, learning by doing, and turning ideas into code.
 
 <br>
 
-<a href="https://filipdalik.github.io/osobni-stranka/">
-  <img src="https://img.shields.io/badge/🌐_PORTFOLIO-Explore-2563EB?style=for-the-badge&labelColor=111827" alt="Explore portfolio">
-</a>
-&nbsp;
-<a href="https://github.com/filipdalik?tab=repositories">
-  <img src="https://img.shields.io/badge/⌘_PROJECTS-Browse-16A085?style=for-the-badge&labelColor=111827" alt="Browse projects">
-</a>
+<table align="center" border="0" cellpadding="0" cellspacing="0">
+  <tr>
+    <td align="center" width="220">
+      <a href="https://filipdalik.github.io/osobni-stranka/" style="text-decoration:none;border:0;">
+        <img src="https://img.shields.io/badge/🌐_PORTFOLIO-2563EB?style=for-the-badge&labelColor=111827" alt="Portfolio" border="0">
+      </a>
+    </td>
+    <td align="center" width="220">
+      <a href="https://github.com/filipdalik?tab=repositories" style="text-decoration:none;border:0;">
+        <img src="https://img.shields.io/badge/⌘_PROJECTS-16A085?style=for-the-badge&labelColor=111827" alt="Projects" border="0">
+      </a>
+    </td>
+  </tr>
+</table>
 
 </div>
 
