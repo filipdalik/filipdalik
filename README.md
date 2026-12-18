@@ -1,36 +1,46 @@
-# Filip Dalík
+![Filip Dalík — Software and Web Development](./assets/profile-header.svg)
 
-Programming · Software development · Web development
+<p align="center">
+  <a href="https://filipdalik.github.io/osobni-stranka/"><strong>Portfolio</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/filipdalik?tab=repositories"><strong>Repositories</strong></a>
+</p>
 
-I enjoy programming in multiple languages and building software projects, from applications and games to responsive websites. Here you can explore some of my work.
+## About
 
-[Portfolio website](https://filipdalik.github.io/osobni-stranka/) · [GitHub](https://github.com/filipdalik)
+I enjoy building software across programming languages, from application logic and games to responsive web interfaces. This profile brings together selected projects and the technologies behind them.
 
-## Featured projects
-
-### [Tajemné městečko](https://github.com/filipdalik/TajemneMesteckoHra)
-A Java text adventure set in an abandoned town. Explore locations, interact with characters, collect items and complete quests to restore the town.
-
-`Java` · `Maven` · `Text adventure`
-
-### [Florbalová aplikace](https://github.com/filipdalik/Florbalova_aplikace)
-A Java project focused on floorball.
-
-`Java`
+## Selected projects
 
 ### [Personal portfolio](https://github.com/filipdalik/osobni-stranka)
-A responsive personal website featuring an introduction, projects, skills and contact information. The layout supports dark mode, increased contrast and reduced motion preferences.
 
-[View the website](https://filipdalik.github.io/osobni-stranka/)
+A responsive personal website for presenting projects, skills and contact information. Its styling adapts to dark mode, increased contrast and reduced motion preferences.
 
-`CSS` · `Responsive design` · `Accessibility`
+**HTML · CSS · Responsive design**
+
+[Live website](https://filipdalik.github.io/osobni-stranka/)
+
+### [Tajemné městečko](https://github.com/filipdalik/TajemneMesteckoHra)
+
+A text adventure in which players explore a town, interact with characters, collect items and complete quests to restore it.
+
+**Java · Maven · Game development**
+
+### [Florbalová aplikace](https://github.com/filipdalik/Florbalova_aplikace)
+
+A Java application project centered on floorball.
+
+**Java · Application development**
 
 ## Technologies & tools
 
-- **Programming:** Java
-- **Web:** HTML, CSS
-- **Build & version control:** Maven, Git
+| Area | Technologies |
+| --- | --- |
+| Programming | Java |
+| Web development | HTML, CSS |
+| Build & version control | Maven, Git |
+| Interface design | Responsive layouts, accessibility |
 
-## Explore my work
+---
 
-Browse my [public repositories](https://github.com/filipdalik?tab=repositories) to see the source code and project documentation.
+Explore the repositories for source code and project details.
