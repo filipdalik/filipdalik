@@ -1,8 +1,8 @@
 # Filip Dalík
 
-Software development portfolio · Java · Web development
+Programming · Software development · Web development
 
-I build Java applications and responsive websites. Here you can explore my projects, from a text-based adventure game to a personal portfolio website.
+I enjoy programming in multiple languages and building software projects, from applications and games to responsive websites. Here you can explore some of my work.
 
 [Portfolio website](https://filipdalik.github.io/osobni-stranka/) · [GitHub](https://github.com/filipdalik)
 
