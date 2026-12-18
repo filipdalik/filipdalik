@@ -10,10 +10,11 @@ Building practical projects, learning by doing, and turning ideas into code.
 <br>
 
 <a href="https://filipdalik.github.io/osobni-stranka/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20my%20website-2563EB?style=for-the-badge" alt="Portfolio">
+  <img src="https://img.shields.io/badge/🌐_PORTFOLIO-Explore-2563EB?style=for-the-badge&labelColor=111827" alt="Explore portfolio">
 </a>
+&nbsp;
 <a href="https://github.com/filipdalik?tab=repositories">
-  <img src="https://img.shields.io/badge/GITHUB-Explore%20my%20projects-181717?style=for-the-badge&logo=github" alt="GitHub repositories">
+  <img src="https://img.shields.io/badge/⌘_PROJECTS-Browse-16A085?style=for-the-badge&labelColor=111827" alt="Browse projects">
 </a>
 
 </div>
@@ -67,17 +68,23 @@ I'm especially interested in clean, useful solutions, learning new tools, and ex
 ### Floorball Match Manager
 A Java Swing desktop application for managing floorball matches, including the match timer, score, goals, assists, penalties, and statistics.
 
-[View repository →](https://github.com/filipdalik/Florbalova_aplikace)
+<a href="https://github.com/filipdalik/Florbalova_aplikace">
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Floorball Match Manager repository">
+</a>
 
 ### Tajemné městečko
 A Java text-based adventure game focused on exploration, characters, items, and quests.
 
-[View repository →](https://github.com/filipdalik/TajemneMesteckoHra)
+<a href="https://github.com/filipdalik/TajemneMesteckoHra">
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Tajemné městečko repository">
+</a>
 
 ### Personal portfolio
 My personal website, created to present my work and development projects.
 
-[Visit website →](https://filipdalik.github.io/osobni-stranka/)
+<a href="https://filipdalik.github.io/osobni-stranka/">
+  <img src="https://img.shields.io/badge/OPEN_WEBSITE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open personal portfolio website">
+</a>
 
 ---
 
@@ -94,8 +101,16 @@ My personal website, created to present my work and development projects.
 
 <div align="center">
 
-**Thanks for stopping by.**
+### Let's connect
 
-[Portfolio](https://filipdalik.github.io/osobni-stranka/) · [GitHub repositories](https://github.com/filipdalik?tab=repositories)
+<a href="https://filipdalik.github.io/osobni-stranka/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
+</a>
+<a href="https://github.com/filipdalik?tab=repositories">
+  <img src="https://img.shields.io/badge/ALL_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" alt="All repositories">
+</a>
+
+<br><br>
+<sub>Thanks for stopping by.</sub>
 
 </div>
