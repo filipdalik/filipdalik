@@ -8,7 +8,7 @@
 
 ## About
 
-I enjoy building software across programming languages, from application logic and games to responsive web interfaces. This profile brings together selected projects and the technologies behind them.
+I enjoy building software across programming languages, from application logic and games to responsive web interfaces. I like learning new technologies, solving problems and exploring how AI can support software development.
 
 ## Selected projects
 
@@ -22,25 +22,42 @@ A responsive personal website for presenting projects, skills and contact inform
 
 ### [Tajemné městečko](https://github.com/filipdalik/TajemneMesteckoHra)
 
-A text adventure in which players explore a town, interact with characters, collect items and complete quests to restore it.
+A Java text adventure in which players explore a town, interact with characters, collect items and complete quests.
 
 **Java · Maven · Game development**
 
 ### [Florbalová aplikace](https://github.com/filipdalik/Florbalova_aplikace)
 
-A Java application project centered on floorball.
+A Java Swing application for managing floorball matches, including the match timer, scores, goals, assists, penalties and statistics.
 
-**Java · Application development**
+**Java · Swing · Application development**
 
 ## Technologies & tools
 
-| Area | Technologies |
+### Programming languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,java,python,html,css,js" alt="C#, Java, Python, HTML, CSS and JavaScript" />
+</p>
+
+### Tools & technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" alt="MySQL, Git, GitHub and Visual Studio Code" />
+</p>
+
+| Skill | Level |
 | --- | --- |
-| Programming | Java |
-| Web development | HTML, CSS |
-| Build & version control | Maven, Git |
-| Interface design | Responsive layouts, accessibility |
+| C# | Intermediate |
+| Java | Intermediate |
+| Python | Intermediate |
+| HTML & CSS | Intermediate |
+| JavaScript | Intermediate |
+| MySQL | Intermediate |
+| Git & GitHub | Intermediate |
+| Visual Studio Code | Intermediate |
+| AI tools and AI-assisted workflows | Advanced |
 
 ---
 
-Explore the repositories for source code and project details.
+All projects featured here are independently developed. Feel free to explore the repositories to see the code and implementation details.
