@@ -103,16 +103,11 @@ My personal website, created to present my work and development projects.
 
 ### Let's connect
 
-<a href="https://filipdalik.github.io/osobni-stranka/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
-</a>
-<a href="https://github.com/filipdalik?tab=repositories">
-  <img src="https://img.shields.io/badge/ALL_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" alt="All repositories">
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.instagram.com/filipp.48/">
-  <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-</a>
+<p align="center">
+  <a href="https://filipdalik.github.io/osobni-stranka/"><img src="https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" border="0"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/filipdalik?tab=repositories"><img src="https://img.shields.io/badge/ALL_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" border="0"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/filipp.48/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" border="0"></a>
+</p>
 
 <br><br>
 <sub>Thanks for stopping by.</sub>
